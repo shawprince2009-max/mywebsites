@@ -1,0 +1,1750 @@
+/* ================================
+   Shristi Sorry Website
+   Premium Romantic CSS
+================================ */
+
+
+/* Reset */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+
+body{
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    overflow:hidden;
+
+    background:
+
+    linear-gradient(
+        135deg,
+        #ffd6e8,
+        #fff0f6,
+        #ffcce0
+    );
+
+    font-family:'Poppins',sans-serif;
+
+}
+
+
+/* Background Glow */
+
+body::before{
+
+    content:"";
+
+    position:absolute;
+
+    width:500px;
+
+    height:500px;
+
+    background:#ff8fb7;
+
+    border-radius:50%;
+
+    filter:blur(120px);
+
+    top:-200px;
+
+    left:-200px;
+
+    opacity:.5;
+
+}
+
+
+body::after{
+
+    content:"";
+
+    position:absolute;
+
+    width:500px;
+
+    height:500px;
+
+    background:#c77dff;
+
+    border-radius:50%;
+
+    filter:blur(120px);
+
+    bottom:-200px;
+
+    right:-200px;
+
+    opacity:.4;
+
+}
+
+
+
+/* Floating Hearts Area */
+
+.hearts span{
+
+    position:absolute;
+
+    bottom:-50px;
+
+    font-size:30px;
+
+    animation:heartMove 10s linear infinite;
+
+    opacity:.7;
+
+}
+
+
+/* Different Heart Positions */
+
+.hearts span:nth-child(1){
+
+    left:5%;
+
+    animation-delay:0s;
+
+}
+
+
+.hearts span:nth-child(2){
+
+    left:18%;
+
+    animation-delay:2s;
+
+}
+
+
+.hearts span:nth-child(3){
+
+    left:35%;
+
+    animation-delay:4s;
+
+}
+
+
+.hearts span:nth-child(4){
+
+    left:50%;
+
+    animation-delay:1s;
+
+}
+
+
+.hearts span:nth-child(5){
+
+    left:65%;
+
+    animation-delay:3s;
+
+}
+
+
+.hearts span:nth-child(6){
+
+    left:75%;
+
+    animation-delay:5s;
+
+}
+
+
+.hearts span:nth-child(7){
+
+    left:85%;
+
+    animation-delay:2.5s;
+
+}
+
+
+.hearts span:nth-child(8){
+
+    left:92%;
+
+    animation-delay:6s;
+
+}
+
+
+
+@keyframes heartMove{
+
+
+0%{
+
+transform:
+
+translateY(0)
+
+rotate(0deg);
+
+opacity:0;
+
+}
+
+
+20%{
+
+opacity:1;
+
+}
+
+
+100%{
+
+transform:
+
+translateY(-120vh)
+
+rotate(360deg);
+
+opacity:0;*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+
+body{
+
+min-height:100vh;
+
+font-family:'Poppins',sans-serif;
+
+overflow-x:hidden;
+
+background:
+
+linear-gradient(
+135deg,
+#ffd1e3,
+#fff5fa,
+#ffc1dc
+);
+
+color:#444;
+
+}
+
+
+
+/* =====================
+LOADER
+===================== */
+
+
+.loader{
+
+position:fixed;
+
+height:100vh;
+
+width:100%;
+
+background:#fff0f6;
+
+display:flex;
+
+flex-direction:column;
+
+justify-content:center;
+
+align-items:center;
+
+z-index:999;
+
+animation:hideLoader 4s forwards;
+
+}
+
+
+.loader-heart{
+
+font-size:90px;
+
+animation:beat 1s infinite;
+
+}
+
+
+
+.loader h2{
+
+color:#ff4081;
+
+margin-top:20px;
+
+}
+
+
+
+@keyframes beat{
+
+0%{
+transform:scale(1);
+}
+
+50%{
+transform:scale(1.2);
+}
+
+100%{
+transform:scale(1);
+}
+
+}
+
+
+
+@keyframes hideLoader{
+
+0%{
+opacity:1;
+}
+
+85%{
+opacity:1;
+}
+
+100%{
+
+opacity:0;
+
+visibility:hidden;
+
+}
+
+}
+
+
+
+
+
+/* =====================
+MUSIC BUTTON
+===================== */
+
+
+.music-btn{
+
+position:fixed;
+
+top:20px;
+
+right:20px;
+
+z-index:50;
+
+}
+
+
+
+.music-btn button{
+
+width:55px;
+
+height:55px;
+
+border-radius:50%;
+
+border:none;
+
+background:#ff4f87;
+
+font-size:25px;
+
+cursor:pointer;
+
+color:white;
+
+}
+
+
+
+
+
+/* =====================
+FLOATING HEARTS
+===================== */
+
+
+.hearts span{
+
+position:absolute;
+
+bottom:-100px;
+
+font-size:30px;
+
+animation:float 12s linear infinite;
+
+opacity:.8;
+
+}
+
+
+.hearts span:nth-child(1){
+left:5%;
+animation-delay:0s;
+}
+
+
+.hearts span:nth-child(2){
+left:15%;
+animation-delay:2s;
+}
+
+
+.hearts span:nth-child(3){
+left:30%;
+animation-delay:4s;
+}
+
+
+.hearts span:nth-child(4){
+left:45%;
+animation-delay:1s;
+}
+
+
+.hearts span:nth-child(5){
+left:60%;
+animation-delay:3s;
+}
+
+
+.hearts span:nth-child(6){
+left:75%;
+animation-delay:5s;
+}
+
+
+.hearts span:nth-child(7){
+left:85%;
+animation-delay:6s;
+}
+
+
+.hearts span:nth-child(8){
+left:95%;
+animation-delay:2s;
+}
+
+
+
+
+@keyframes float{
+
+
+0%{
+
+transform:
+translateY(0)
+rotate(0);
+
+opacity:0;
+
+}
+
+
+20%{
+
+opacity:1;
+
+}
+
+
+100%{
+
+transform:
+translateY(-120vh)
+rotate(360deg);
+
+opacity:0;
+
+}
+
+
+}
+
+
+
+
+
+/* =====================
+HERO
+===================== */
+
+
+.hero{
+
+min-height:100vh;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+padding:30px;
+
+}
+
+
+
+.main-card{
+
+
+max-width:600px;
+
+width:90%;
+
+padding:50px 40px;
+
+text-align:center;
+
+
+background:
+
+rgba(255,255,255,.35);
+
+
+backdrop-filter:blur(20px);
+
+
+border-radius:40px;
+
+
+box-shadow:
+
+0 30px 70px rgba(255,64,129,.25);
+
+
+animation:show 1.5s;
+
+
+}
+
+
+
+
+@keyframes show{
+
+
+from{
+
+opacity:0;
+
+transform:
+translateY(60px);
+
+}
+
+
+to{
+
+opacity:1;
+
+transform:
+translateY(0);
+
+}
+
+
+}
+
+
+
+
+.big-heart{
+
+font-size:100px;
+
+animation:beat 2s infinite;
+
+}
+
+
+
+
+
+.main-card h3{
+
+font-size:32px;
+
+color:#ff4081;
+
+}
+
+
+
+.main-card h1{
+
+
+font-family:'Great Vibes',cursive;
+
+font-size:80px;
+
+color:#ff2f75;
+
+margin:10px;
+
+}
+
+
+
+.main-card h2{
+
+color:#ff6f9d;
+
+}
+
+
+
+.main-card p{
+
+font-size:18px;
+
+line-height:32px;
+
+margin:25px 0;
+
+}
+
+
+
+
+button{
+
+
+padding:18px 45px;
+
+border:none;
+
+border-radius:50px;
+
+background:
+
+linear-gradient(
+45deg,
+#ff4081,
+#ff8fab
+);
+
+
+color:white;
+
+font-size:18px;
+
+cursor:pointer;
+
+transition:.4s;
+
+}
+
+
+
+button:hover{
+
+transform:scale(1.1);
+
+}
+
+
+
+
+
+
+
+/* =====================
+HIDDEN SECTION
+===================== */
+
+
+.hidden-section{
+
+padding:60px 20px;
+
+display:flex;
+
+justify-content:center;
+
+}
+
+
+
+.box{
+
+background:white;
+
+padding:40px;
+
+border-radius:30px;
+
+text-align:center;
+
+max-width:600px;
+
+box-shadow:0 20px 50px #ffb6ce;
+
+}
+
+
+
+.box h1{
+
+font-family:'Great Vibes';
+
+font-size:70px;
+
+color:#ff4081;
+
+}
+
+
+
+
+
+
+
+/* =====================
+CARDS
+===================== */
+
+
+.cards{
+
+display:flex;
+
+justify-content:center;
+
+gap:25px;
+
+flex-wrap:wrap;
+
+padding:40px;
+
+}
+
+
+
+.small-card{
+
+width:250px;
+
+padding:30px;
+
+background:white;
+
+border-radius:30px;
+
+text-align:center;
+
+box-shadow:0 15px 40px #ffc0d6;
+
+transition:.4s;
+
+}
+
+
+
+.small-card:hover{
+
+transform:translateY(-15px);
+
+}
+
+
+
+.small-card div{
+
+font-size:50px;
+
+}
+
+
+
+
+
+
+
+/* =====================
+MEMORY
+===================== */
+
+
+.memory-preview{
+
+text-align:center;
+
+padding:60px 20px;
+
+}
+
+
+
+.memory-preview h2{
+
+font-size:35px;
+
+color:#ff4081;
+
+}
+
+
+
+.photo-box{
+
+display:flex;
+
+justify-content:center;
+
+gap:20px;
+
+flex-wrap:wrap;
+
+margin:30px;
+
+}
+
+
+
+.photo-box div{
+
+height:180px;
+
+width:180px;
+
+background:#ffe0eb;
+
+border-radius:25px;
+
+display:flex;
+
+align-items:center;
+
+justify-content:center;
+
+font-size:60px;
+
+}
+
+
+
+
+
+
+
+/* =====================
+GIFT
+===================== */
+
+
+.surprise{
+
+text-align:center;
+
+padding:60px;
+
+}
+
+
+
+.gift-box{
+
+font-size:100px;
+
+cursor:pointer;
+
+animation:gift 2s infinite;
+
+}
+
+
+
+@keyframes gift{
+
+50%{
+
+transform:translateY(-20px);
+
+}
+
+}
+
+
+
+
+
+/* =====================
+MOBILE
+===================== */
+
+
+@media(max-width:600px){
+
+
+.main-card{
+
+padding:35px 20px;
+
+}
+
+
+.main-card h1{
+
+font-size:55px;
+
+}
+
+
+.box h1{
+
+font-size:50px;
+
+}
+
+
+.small-card{
+
+width:90%;
+
+}
+
+
+}
+
+}
+
+
+}
+
+
+
+/* Main Card */
+
+
+.card{
+
+    position:relative;
+
+    width:90%;
+
+    max-width:550px;
+
+    padding:50px 40px;
+
+    text-align:center;
+
+    background:
+
+    rgba(255,255,255,.35);
+
+
+    backdrop-filter:blur(20px);
+
+
+    border-radius:40px;
+
+
+    border:
+
+    2px solid rgba(255,255,255,.5);
+
+
+    box-shadow:
+
+    0 30px 60px rgba(255,80,140,.25);
+
+
+    animation:
+
+    cardShow 1.5s ease;
+
+}
+
+
+
+/* Card Animation */
+
+@keyframes cardShow{
+
+
+from{
+
+opacity:0;
+
+transform:
+
+translateY(80px)
+
+scale(.8);
+
+}
+
+
+to{
+
+opacity:1;
+
+transform:
+
+translateY(0)
+
+scale(1);
+
+}
+
+
+}
+
+
+
+/* Heart Circle */
+
+
+.circle{
+
+
+width:120px;
+
+height:120px;
+
+
+margin:auto;
+
+
+display:flex;
+
+
+justify-content:center;
+
+
+align-items:center;
+
+
+font-size:65px;
+
+
+background:
+
+linear-gradient(
+
+135deg,
+
+#ff4f87,
+
+#ff9fc5
+
+);
+
+
+border-radius:50%;
+
+
+box-shadow:
+
+0 15px 40px rgba(255,70,130,.4);
+
+
+animation:
+
+pulse 2s infinite;
+
+
+}
+
+
+
+@keyframes pulse{
+
+
+0%{
+
+transform:scale(1);
+
+}
+
+
+50%{
+
+transform:scale(1.1);
+
+}
+
+
+100%{
+
+transform:scale(1);
+
+}
+
+
+}
+
+
+
+/* Heading */
+
+
+.card h3{
+
+margin-top:25px;
+
+font-size:28px;
+
+color:#ff4081;
+
+font-weight:600;
+
+}
+
+
+
+.card h1{
+
+
+font-family:'Great Vibes',cursive;
+
+
+font-size:65px;
+
+
+color:#ff2f75;
+
+
+margin:15px 0;
+
+
+}
+
+
+
+.card p{
+
+
+font-size:18px;
+
+
+line-height:32px;
+
+
+color:#555;
+
+
+margin:15px 0;
+
+
+}
+
+
+
+.card strong{
+
+
+color:#ff4081;
+
+
+}
+
+
+
+/* Button */
+
+
+button{
+
+
+margin-top:30px;
+
+
+padding:18px 45px;
+
+
+border:none;
+
+
+outline:none;
+
+
+border-radius:50px;
+
+
+font-size:20px;
+
+
+font-weight:600;
+
+
+cursor:pointer;
+
+
+color:white;
+
+
+background:
+
+linear-gradient(
+
+45deg,
+
+#ff4081,
+
+#ff85a2
+
+);
+
+
+
+box-shadow:
+
+0 15px 30px rgba(255,64,129,.4);
+
+
+transition:.4s;
+
+
+}
+
+
+
+button:hover{
+
+
+transform:
+
+scale(1.1);
+
+
+box-shadow:
+
+0 20px 50px rgba(255,64,129,.6);
+
+
+}
+
+
+
+/* Mobile Design */
+
+
+@media(max-width:600px){
+
+
+.card{
+
+
+padding:35px 20px;
+
+
+}
+
+
+.circle{
+
+
+width:90px;
+
+height:90px;
+
+
+font-size:50px;
+
+
+}
+
+
+.card h1{
+
+
+font-size:50px;
+
+
+}
+
+
+.card h3{
+
+
+font-size:22px;
+
+
+}
+
+
+.card p{
+
+
+font-size:15px;
+
+
+}
+
+
+button{
+
+
+font-size:17px;
+
+
+padding:15px 35px;
+
+
+}
+
+
+}/* Sorry Page */
+
+
+.sorry-card{
+
+animation:
+
+show 1.5s ease;
+
+}
+
+
+
+#typing{
+
+color:#ff4081;
+
+font-size:22px;
+
+font-weight:600;
+
+min-height:60px;
+
+}
+
+
+
+.letter-box{
+
+background:
+
+rgba(255,255,255,.6);
+
+padding:30px;
+
+border-radius:25px;
+
+margin:30px 0;
+
+box-shadow:
+
+0 15px 30px rgba(255,80,130,.2);
+
+}
+
+
+
+.letter-box p{
+
+font-size:17px;
+
+line-height:30px;
+
+margin-bottom:15px;
+
+}
+/* =========================
+MEMORIES PAGE
+========================= */
+
+
+.memories-card{
+
+max-width:900px;
+
+}
+
+
+
+.gallery{
+
+display:flex;
+
+justify-content:center;
+
+flex-wrap:wrap;
+
+gap:25px;
+
+margin:30px 0;
+
+}
+
+
+
+.memory{
+
+width:200px;
+
+background:white;
+
+padding:15px;
+
+border-radius:25px;
+
+box-shadow:
+
+0 15px 35px rgba(255,80,130,.25);
+
+transition:.4s;
+
+}
+
+
+
+.memory:hover{
+
+transform:
+
+translateY(-15px)
+rotate(3deg);
+
+}
+
+
+
+.memory img{
+
+width:100%;
+
+height:180px;
+
+object-fit:cover;
+
+border-radius:20px;
+
+}
+
+
+
+.memory h3{
+
+color:#ff4081;
+
+margin-top:15px;
+
+font-size:18px;
+
+}
+
+
+
+
+@media(max-width:600px){
+
+
+.memory{
+
+width:90%;
+
+}
+
+
+}
+
+
+.sorry-card button{
+
+margin-top:20px;
+
+}/* ======================
+GIFTS PAGE
+====================== */
+
+
+.gift-page{
+
+max-width:900px;
+
+}
+
+
+
+.gift-container{
+
+display:flex;
+
+justify-content:center;
+
+flex-wrap:wrap;
+
+gap:25px;
+
+margin:30px 0;
+
+}
+
+
+
+
+.gift-card{
+
+width:150px;
+
+padding:25px 15px;
+
+background:white;
+
+border-radius:30px;
+
+cursor:pointer;
+
+box-shadow:
+
+0 15px 35px rgba(255,70,130,.25);
+
+transition:.4s;
+
+}
+
+
+
+.gift-card:hover{
+
+transform:
+
+translateY(-15px)
+scale(1.05);
+
+}
+
+
+
+
+.gift-icon{
+
+font-size:60px;
+
+}
+
+
+
+.gift-card h3{
+
+color:#ff4081;
+
+margin-top:15px;
+
+}
+
+
+
+
+
+#messageBox{
+
+display:none;
+
+background:#fff0f6;
+
+padding:25px;
+
+border-radius:25px;
+
+margin:25px 0;
+
+animation:show .5s;
+
+}
+
+
+
+#messageBox h2{
+
+color:#ff4081;
+
+font-family:'Great Vibes';
+
+font-size:45px;
+
+}
+
+
+
+#messageBox p{
+
+font-size:18px;
+
+}
+
+
+
+@media(max-width:600px){
+
+
+.gift-card{
+
+width:120px;
+
+}
+
+
+.gift-icon{
+
+font-size:45px;
+
+}/* ======================
+LETTER PAGE
+====================== */
+
+
+.letter-page{
+
+max-width:700px;
+
+}
+
+
+
+.envelope{
+
+margin:30px auto;
+
+background:#ffb6cf;
+
+padding:25px;
+
+border-radius:30px;
+
+box-shadow:
+
+0 20px 40px rgba(255,70,130,.25);
+
+}
+
+
+
+.paper{
+
+background:white;
+
+padding:35px;
+
+border-radius:20px;
+
+min-height:350px;
+
+text-align:left;
+
+}
+
+
+
+#letterText{
+
+white-space:pre-line;
+
+font-family:'Poppins';
+
+font-size:17px;
+
+line-height:32px;
+
+color:#555;
+
+}
+
+
+
+.letter-page button{
+
+margin-top:30px;
+
+}
+
+
+}/* ======================
+FINAL PAGE
+====================== */
+
+
+.final-card{
+
+max-width:650px;
+
+}
+
+
+
+.buttons{
+
+display:flex;
+
+justify-content:center;
+
+gap:20px;
+
+flex-wrap:wrap;
+
+margin-top:30px;
+
+}
+
+
+
+.buttons button{
+
+min-width:180px;
+
+}
+
+
+
+#finalMessage{
+
+margin-top:35px;
+
+padding:25px;
+
+background:#fff0f6;
+
+border-radius:25px;
+
+animation:show .8s;
+
+}
+
+
+
+#finalMessage h2{
+
+font-family:'Great Vibes';
+
+font-size:55px;
+
+color:#ff4081;
+
+}
+
+
+
+#finalMessage p{
+
+font-size:18px;
+
+}
+
+

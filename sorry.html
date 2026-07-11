@@ -1,0 +1,210 @@
+Shristi-Sorry-Website
+       |
+       └── pages
+              |
+              └── sorry.html<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Sorry Shristi ❤️</title>
+
+
+<link rel="stylesheet" href="../style.css">
+
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+
+</head>
+
+
+
+<body>
+
+
+
+<div class="hearts">
+
+<span>❤️</span>
+<span>💖</span>
+<span>💕</span>
+<span>🌸</span>
+<span>💗</span>
+<span>🤍</span>
+
+</div>
+
+
+
+
+
+<section class="hero">
+
+
+
+<div class="main-card sorry-card">
+
+
+
+<div class="big-heart">
+
+🥺❤️
+
+</div>
+
+
+
+
+<h3>
+
+Shristi...
+
+</h3>
+
+
+
+
+<h1>
+
+I'm Really Sorry
+
+</h1>
+
+
+
+
+<p id="typing">
+
+</p>
+
+
+
+
+
+<div class="letter-box">
+
+
+<p>
+
+I know sometimes my actions hurt you...
+
+I never wanted to make you sad.
+
+Your smile means a lot to me.
+
+</p>
+
+
+
+<p>
+
+I cannot change the past,
+
+but I promise I will try my best
+
+to make things better.
+
+</p>
+
+
+
+<p>
+
+Thank you for being special.
+
+Please forgive me ❤️
+
+</p>
+
+
+</div>
+
+
+
+
+
+
+<button onclick="nextPage()">
+
+See My Memories 📸
+
+</button>
+
+
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+<script>
+
+
+let message=
+
+"Shristi, I want to say something from my heart... ❤️";
+
+
+
+let index=0;
+
+
+function typing(){
+
+
+if(index < message.length){
+
+
+document.getElementById("typing").innerHTML +=
+
+message.charAt(index);
+
+
+index++;
+
+
+setTimeout(typing,80);
+
+
+}
+
+
+}
+
+
+
+typing();
+
+
+
+
+
+function nextPage(){
+
+
+window.location.href="memories.html";
+
+
+}
+
+
+
+</script>
+
+
+
+
+</body>
+
+
+</html>

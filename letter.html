@@ -1,0 +1,235 @@
+Shristi-Sorry-Website
+
+└── pages
+
+      ├── gifts.html
+
+      ├── letter.html
+
+      └── forgive.html<!DOCTYPE html>
+
+<html lang="en">
+
+
+<head>
+
+
+<meta charset="UTF-8">
+
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+<title>A Letter For Shristi 💌</title>
+
+
+
+<link rel="stylesheet" href="../style.css">
+
+
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+
+</head>
+
+
+
+<body>
+
+
+
+
+<div class="hearts">
+
+
+<span>❤️</span>
+<span>💕</span>
+<span>💖</span>
+<span>🌸</span>
+<span>💗</span>
+
+
+</div>
+
+
+
+
+
+
+
+<section class="hero">
+
+
+
+<div class="main-card letter-page">
+
+
+
+
+
+<div class="big-heart">
+
+💌
+
+</div>
+
+
+
+
+
+<h3>
+
+Dear Shristi
+
+</h3>
+
+
+
+
+<h1>
+
+My Heart Letter
+
+</h1>
+
+
+
+
+
+
+<div class="envelope">
+
+
+<div class="paper">
+
+
+<p id="letterText">
+
+</p>
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+
+<button onclick="nextFinal()">
+
+One Last Surprise ❤️
+
+</button>
+
+
+
+
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+
+<script>
+
+
+
+let text = `
+
+Dear Shristi ❤️
+
+
+I don't know if my words can fix everything,
+
+but I want you to know that I truly care about you.
+
+
+I'm sorry for the moments when I made you sad.
+
+Your happiness means a lot to me.
+
+
+Thank you for being such a beautiful part
+
+of my life.
+
+
+I hope this little website brings a smile
+
+to your face.
+
+
+With lots of care and love ❤️
+
+`;
+
+
+
+let i=0;
+
+
+
+function writeLetter(){
+
+
+if(i < text.length){
+
+
+document.getElementById("letterText").innerHTML +=
+
+text.charAt(i);
+
+
+i++;
+
+
+setTimeout(writeLetter,40);
+
+
+}
+
+
+}
+
+
+
+writeLetter();
+
+
+
+
+
+
+function nextFinal(){
+
+
+window.location.href="forgive.html";
+
+
+}
+
+
+
+</script>
+
+
+
+
+
+</body>
+
+
+</html>

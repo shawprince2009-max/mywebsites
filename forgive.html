@@ -1,0 +1,316 @@
+Shristi-Sorry-Website
+
+└── pages
+
+      └── forgive.html<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+<title>Will You Forgive Me Shristi ❤️</title>
+
+
+<link rel="stylesheet" href="../style.css">
+
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+
+</head>
+
+
+
+<body>
+
+
+
+<div class="hearts">
+
+<span>❤️</span>
+<span>💖</span>
+<span>💕</span>
+<span>🌸</span>
+<span>💗</span>
+
+</div>
+
+
+
+
+<section class="hero">
+
+
+
+<div class="main-card final-card">
+
+
+<div class="big-heart">
+
+🥺❤️
+
+</div>
+
+
+
+<h3>
+
+Shristi...
+
+</h3>
+
+
+
+
+<h1>
+
+Will You Forgive Me?
+
+</h1>
+
+
+
+<p>
+
+I hope this little surprise
+
+made you smile.
+
+Thank you for reading everything
+
+till here ❤️
+
+</p>
+
+
+
+
+<div class="buttons">
+
+
+<button onclick="forgive()">
+
+YES ❤️
+
+</button>
+
+
+
+<button onclick="tryAgain()">
+
+One More Chance 🥺
+
+</button>
+
+
+</div>
+
+
+
+
+
+<div id="finalMessage">
+
+
+</div>
+
+
+
+</div>
+
+
+
+</section>
+
+
+
+
+
+
+
+<script>
+
+
+
+
+function forgive(){
+
+
+
+celebrate();
+
+
+
+document.getElementById("finalMessage").innerHTML=
+
+`
+
+<h2>
+
+Thank You Shristi ❤️
+
+</h2>
+
+
+<p>
+
+Your smile means everything to me.
+
+I promise to take care of it. 💖
+
+</p>
+
+`;
+
+
+
+}
+
+
+
+
+function tryAgain(){
+
+
+document.getElementById("finalMessage").innerHTML=
+
+`
+
+<h2>
+
+I Will Try Harder 🥺❤️
+
+</h2>
+
+
+<p>
+
+Thank you for giving me another chance.
+
+</p>
+
+`;
+
+
+celebrate();
+
+
+}
+
+
+
+
+
+
+
+
+function celebrate(){
+
+
+
+for(let i=0;i<80;i++){
+
+
+let item=document.createElement("div");
+
+
+item.innerHTML=
+
+["❤️","💖","✨","🎉","🌸"][
+
+Math.floor(Math.random()*5)
+
+];
+
+
+
+item.style.position="fixed";
+
+item.style.left=Math.random()*100+"%";
+
+item.style.top="-20px";
+
+item.style.fontSize=
+
+Math.random()*30+20+"px";
+
+item.style.zIndex="999";
+
+
+
+document.body.appendChild(item);
+
+
+
+
+item.animate([
+
+
+{
+
+transform:"translateY(0) rotate(0)",
+
+opacity:1
+
+},
+
+
+{
+
+transform:
+
+`translateY(100vh) rotate(720deg)`,
+
+opacity:0
+
+}
+
+
+],{
+
+
+duration:
+
+3000+Math.random()*2000,
+
+easing:"ease-out"
+
+
+});
+
+
+
+setTimeout(()=>{
+
+item.remove();
+
+},5000);
+
+
+
+}
+
+
+
+}
+
+
+
+
+
+</script>
+
+
+
+
+
+
+</body>
+
+</html>
